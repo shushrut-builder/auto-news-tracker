@@ -199,6 +199,12 @@
    "error": "(550, b'Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.')",
    "mode": "send",
    "status": "failed"
+  },
+  {
+   "at": "2026-12-01T02:57:45.470037+00:00",
+   "error": "(550, b'Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.')",
+   "mode": "send",
+   "status": "failed"
   }
  ],
  "sent_items": []
